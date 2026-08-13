@@ -9,7 +9,7 @@ permalink: /privacy/
   <h1>Privacy Policy</h1>
   <p class="effective-date">Effective date: July 9, 2026</p>
 
-  <p>YouTube Auto Liker is designed to run in your browser and help automate liking YouTube videos based on the extension's settings.</p>
+  <p>This policy applies to both YouTube Auto Liker (Full) and YouTube Auto Liker Lite. Each extension is designed to run in your browser and help automate liking YouTube videos based on its settings.</p>
 
   <h2>Information Collected</h2>
   <p>YouTube Auto Liker does not sell personal information.</p>

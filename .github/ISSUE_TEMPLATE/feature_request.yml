@@ -1,5 +1,5 @@
 name: Feature request
-description: Suggest an improvement or new feature.
+description: Suggest an improvement for the Full edition, Lite edition, or both.
 title: "[Feature]: "
 labels:
   - enhancement
@@ -8,6 +8,16 @@ body:
     attributes:
       value: |
         Thanks for the suggestion. Please do not include personal information, private YouTube account details, or sensitive browser data.
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Which edition is this request for?
+      options:
+        - YouTube Auto Liker (Full)
+        - YouTube Auto Liker Lite
+        - Both editions
+    validations:
+      required: true
   - type: textarea
     id: problem
     attributes:

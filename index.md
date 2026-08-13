@@ -5,9 +5,9 @@ title: YouTube Auto Liker Support
 
 <section class="hero">
   <div>
-    <p class="eyebrow">Chrome extension support</p>
+    <p class="eyebrow">Support for both editions</p>
     <h1>YouTube Auto Liker Support</h1>
-    <p class="lead">Get help, report bugs, request features, and find policy information for the YouTube Auto Liker Chrome extension.</p>
+    <p class="lead">Get help, report bugs, request features, and find policy information for YouTube Auto Liker and YouTube Auto Liker Lite.</p>
     <div class="actions">
       <a class="button" href="https://github.com/kris-hamade/youtube-auto-liker-support/issues/new/choose">Open a support request</a>
       <a class="button secondary" href="{{ '/privacy/' | relative_url }}">Read privacy policy</a>
@@ -20,11 +20,29 @@ title: YouTube Auto Liker Support
     <ul>
       <li>What you expected to happen</li>
       <li>What actually happened</li>
+      <li>Whether you use the Full or Lite edition</li>
       <li>Your Chrome version</li>
       <li>Extension version</li>
       <li>Whether it affects all videos or only certain channels</li>
     </ul>
   </aside>
+</section>
+
+<section aria-labelledby="supported-editions">
+  <h2 id="supported-editions">Supported Editions</h2>
+  <p class="section-intro">This support center covers both Chrome extensions. Choose the edition shown on your extension details page when opening an issue.</p>
+  <div class="edition-grid">
+    <article class="edition-card">
+      <span class="edition-badge">Full</span>
+      <h3>YouTube Auto Liker</h3>
+      <p>Support, bug reports, and feature requests for the full edition.</p>
+    </article>
+    <article class="edition-card">
+      <span class="edition-badge lite">Lite</span>
+      <h3>YouTube Auto Liker Lite</h3>
+      <p>Support, bug reports, and feature requests for the Lite edition.</p>
+    </article>
+  </div>
 </section>
 
 <section>

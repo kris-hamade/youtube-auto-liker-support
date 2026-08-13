@@ -1,6 +1,6 @@
 # YouTube Auto Liker Support
 
-Official support and documentation for the YouTube Auto Liker Chrome extension.
+Official support and documentation for the YouTube Auto Liker (Full) and YouTube Auto Liker Lite Chrome extensions.
 
 Need help, found a bug, or have a feature request?
 
@@ -14,6 +14,7 @@ When reporting a bug, please include:
 
 - What you expected to happen
 - What actually happened
+- Which edition you use: Full or Lite
 - Your Chrome version
 - Extension version
 - Whether the issue happens on all YouTube videos or only certain channels
@@ -29,4 +30,4 @@ Please do not include personal information, private YouTube account details, or 
 
 ## About This Repository
 
-This repository is for public support, issue tracking, frequently asked questions, and policy documents for YouTube Auto Liker. It does not contain extension source code.
+This repository is for public support, issue tracking, frequently asked questions, and policy documents for both editions of YouTube Auto Liker. It does not contain extension source code.

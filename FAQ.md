@@ -10,7 +10,15 @@ permalink: /faq/
 
 ## What is YouTube Auto Liker?
 
-YouTube Auto Liker is a Chrome extension that helps automate liking YouTube videos based on the extension's settings.
+YouTube Auto Liker is available in Full and Lite editions. Both are Chrome extensions that help automate liking YouTube videos based on the extension's settings.
+
+## Are both the Full and Lite editions supported here?
+
+Yes. Select your edition when opening a bug report or support request. For a feature idea that applies to both, select **Both editions**.
+
+## How do I know which edition and version I have?
+
+Open `chrome://extensions`, find the extension, and check its name and version. Report **YouTube Auto Liker (Full)** or **YouTube Auto Liker Lite** exactly as shown.
 
 ## Where do I get support?
 
@@ -24,6 +32,7 @@ Please include:
 
 - What you expected to happen
 - What actually happened
+- Which edition you use: Full or Lite
 - Your Chrome version
 - Extension version
 - Whether the issue happens on all YouTube videos or only certain channels

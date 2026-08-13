@@ -8,7 +8,7 @@ permalink: /support/
 
 # Support
 
-Need help, found a bug, or have a feature request?
+Need help, found a bug, or have a feature request for **YouTube Auto Liker (Full)** or **YouTube Auto Liker Lite**?
 
 Please open a support request here:
 
@@ -18,6 +18,7 @@ When reporting a bug, please include:
 
 - What you expected to happen
 - What actually happened
+- Which edition you use: Full or Lite
 - Your Chrome version
 - Extension version
 - Whether the issue happens on all YouTube videos or only certain channels

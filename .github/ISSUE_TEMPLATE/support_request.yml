@@ -1,5 +1,5 @@
 name: Support request
-description: Ask for help using the extension.
+description: Ask for help with the Full or Lite edition.
 title: "[Support]: "
 labels:
   - question
@@ -7,7 +7,16 @@ body:
   - type: markdown
     attributes:
       value: |
-        Please do not include personal information, private YouTube account details, or sensitive browser data.
+        Support is available for YouTube Auto Liker and YouTube Auto Liker Lite. Please do not include personal information, private YouTube account details, or sensitive browser data.
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Extension edition
+      options:
+        - YouTube Auto Liker (Full)
+        - YouTube Auto Liker Lite
+    validations:
+      required: true
   - type: textarea
     id: question
     attributes:
@@ -26,6 +35,6 @@ body:
     id: extension-version
     attributes:
       label: Extension version
-      placeholder: e.g. 1.0.0
+      placeholder: e.g. 1.0.0 (shown on chrome://extensions)
     validations:
       required: false
