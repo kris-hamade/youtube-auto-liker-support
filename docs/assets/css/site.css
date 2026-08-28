@@ -198,6 +198,10 @@ li + li {
   margin: 22px 0 10px;
 }
 
+.edition-card:last-child {
+  grid-column: 1 / -1;
+}
+
 .edition-card {
   border: 1px solid var(--line);
   border-radius: 8px;
@@ -228,6 +232,15 @@ li + li {
 
 .edition-badge.lite {
   background: var(--ink);
+}
+
+.edition-badge.gmail {
+  background: #1a73e8;
+}
+
+.edition-card .card-action {
+  margin-top: 14px;
+  font-weight: 700;
 }
 
 .link-card {
@@ -327,6 +340,10 @@ li + li {
 
   .edition-grid {
     grid-template-columns: 1fr;
+  }
+
+  .edition-card:last-child {
+    grid-column: auto;
   }
 
   .content-page {

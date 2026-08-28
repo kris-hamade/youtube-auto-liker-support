@@ -8,7 +8,7 @@ permalink: /support/
 
 # Support
 
-Need help, found a bug, or have a feature request for **YouTube Auto Liker (Full)** or **YouTube Auto Liker Lite**?
+Need help, found a bug, or have a feature request for **YouTube Auto Liker (Full)**, **YouTube Auto Liker Lite**, or **Gmail Opener**?
 
 Please open a support request here:
 
@@ -18,12 +18,12 @@ When reporting a bug, please include:
 
 - What you expected to happen
 - What actually happened
-- Which edition you use: Full or Lite
+- Which extension and edition you use
 - Your Chrome version
 - Extension version
-- Whether the issue happens on all YouTube videos or only certain channels
+- Where the issue occurs and how to reproduce it
 
-Please do not include personal information, private YouTube account details, or sensitive browser data.
+Please do not include personal information, private account details, email addresses, or sensitive browser data. Redact Gmail Opener debug logs before sharing them.
 
 ## Before Opening An Issue
 

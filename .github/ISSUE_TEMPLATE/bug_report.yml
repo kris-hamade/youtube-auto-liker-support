@@ -1,5 +1,5 @@
 name: Bug report
-description: Report a problem with the Full or Lite edition.
+description: Report a problem with a supported extension.
 title: "[Bug]: "
 labels:
   - bug
@@ -7,15 +7,16 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for reporting a bug in YouTube Auto Liker or YouTube Auto Liker Lite. Please do not include personal information, private YouTube account details, or sensitive browser data.
+        Thanks for reporting a bug. Please do not include personal information, private account details, email addresses, or sensitive browser data. Redact Gmail Opener debug logs before sharing them.
   - type: dropdown
-    id: edition
+    id: extension
     attributes:
-      label: Extension edition
-      description: Select the edition where the problem occurs.
+      label: Extension
+      description: Select the product where the problem occurs.
       options:
         - YouTube Auto Liker (Full)
         - YouTube Auto Liker Lite
+        - Gmail Opener
     validations:
       required: true
   - type: textarea
@@ -64,6 +65,11 @@ body:
         - All YouTube videos
         - Only certain channels
         - Only certain videos
+        - Gmail account picker
+        - Gmail default-account opening
+        - Gmail Opener options page
+        - Gmail account discovery or ordering
+        - Other
         - Not sure
     validations:
       required: true

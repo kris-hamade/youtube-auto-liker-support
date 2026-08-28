@@ -1,5 +1,5 @@
 name: Support request
-description: Ask for help with the Full or Lite edition.
+description: Ask for help with a supported extension.
 title: "[Support]: "
 labels:
   - question
@@ -7,14 +7,15 @@ body:
   - type: markdown
     attributes:
       value: |
-        Support is available for YouTube Auto Liker and YouTube Auto Liker Lite. Please do not include personal information, private YouTube account details, or sensitive browser data.
+        Support is available for YouTube Auto Liker, YouTube Auto Liker Lite, and Gmail Opener. Please do not include personal information, private account details, email addresses, or sensitive browser data. Redact Gmail Opener debug logs before sharing them.
   - type: dropdown
-    id: edition
+    id: extension
     attributes:
-      label: Extension edition
+      label: Extension
       options:
         - YouTube Auto Liker (Full)
         - YouTube Auto Liker Lite
+        - Gmail Opener
     validations:
       required: true
   - type: textarea

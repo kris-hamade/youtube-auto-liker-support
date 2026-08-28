@@ -1,6 +1,6 @@
-# YouTube Auto Liker Support
+# Hamtech Extension Support
 
-Official support and documentation for the YouTube Auto Liker (Full) and YouTube Auto Liker Lite Chrome extensions.
+Official support and documentation for the YouTube Auto Liker (Full), YouTube Auto Liker Lite, and Gmail Opener Chrome extensions.
 
 Need help, found a bug, or have a feature request?
 
@@ -14,20 +14,20 @@ When reporting a bug, please include:
 
 - What you expected to happen
 - What actually happened
-- Which edition you use: Full or Lite
+- Which extension and edition you use
 - Your Chrome version
 - Extension version
-- Whether the issue happens on all YouTube videos or only certain channels
+- Where the issue occurs and how to reproduce it
 
-Please do not include personal information, private YouTube account details, or sensitive browser data.
+Please do not include personal information, private account details, email addresses, or sensitive browser data. Redact Gmail Opener debug logs before sharing them.
 
 ## Links
 
 - Support: https://github.com/kris-hamade/youtube-auto-liker-support/issues
 - FAQ: ./FAQ.md
 - Privacy Policy: ./PRIVACY.md
-- Chrome Web Store: coming soon
+- Gmail Opener: https://chromewebstore.google.com/detail/gmail-opener/lmjddamlkhjbmehihmohmlbhmgeblmkj
 
 ## About This Repository
 
-This repository is for public support, issue tracking, frequently asked questions, and policy documents for both editions of YouTube Auto Liker. It does not contain extension source code.
+This repository is for public support, issue tracking, frequently asked questions, and policy documents for all supported extensions. It does not contain extension source code.

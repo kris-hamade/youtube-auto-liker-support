@@ -1,13 +1,13 @@
 ---
 layout: default
-title: YouTube Auto Liker Support
+title: Hamtech Extension Support
 ---
 
 <section class="hero">
   <div>
-    <p class="eyebrow">Support for both editions</p>
-    <h1>YouTube Auto Liker Support</h1>
-    <p class="lead">Get help, report bugs, request features, and find policy information for YouTube Auto Liker and YouTube Auto Liker Lite.</p>
+    <p class="eyebrow">Support for Hamtech extensions</p>
+    <h1>Extension Support</h1>
+    <p class="lead">Get help, report bugs, request features, and find policy information for YouTube Auto Liker, YouTube Auto Liker Lite, and Gmail Opener.</p>
     <div class="actions">
       <a class="button" href="https://github.com/kris-hamade/youtube-auto-liker-support/issues/new/choose">Open a support request</a>
       <a class="button secondary" href="{{ '/privacy/' | relative_url }}">Read privacy policy</a>
@@ -20,22 +20,28 @@ title: YouTube Auto Liker Support
     <ul>
       <li>What you expected to happen</li>
       <li>What actually happened</li>
-      <li>Whether you use the Full or Lite edition</li>
+      <li>Which extension and edition you use</li>
       <li>Your Chrome version</li>
       <li>Extension version</li>
-      <li>Whether it affects all videos or only certain channels</li>
+      <li>Where the problem occurs and how to reproduce it</li>
     </ul>
   </aside>
 </section>
 
 <section aria-labelledby="supported-editions">
-  <h2 id="supported-editions">Supported Editions</h2>
-  <p class="section-intro">This support center covers both Chrome extensions. Choose the edition shown on your extension details page when opening an issue.</p>
+  <h2 id="supported-editions">Supported Extensions</h2>
+  <p class="section-intro">Choose the product shown on your extension details page when opening an issue.</p>
   <div class="edition-grid">
     <article class="edition-card">
       <span class="edition-badge">Full</span>
       <h3>YouTube Auto Liker</h3>
       <p>Support, bug reports, and feature requests for the full edition.</p>
+    </article>
+    <article class="edition-card">
+      <span class="edition-badge gmail">Gmail</span>
+      <h3>Gmail Opener</h3>
+      <p>Support for account discovery, picker mode, default-account routing, account ordering, and extension options.</p>
+      <p class="card-action"><a href="https://chromewebstore.google.com/detail/gmail-opener/lmjddamlkhjbmehihmohmlbhmgeblmkj">View in the Chrome Web Store</a></p>
     </article>
     <article class="edition-card">
       <span class="edition-badge lite">Lite</span>
@@ -63,4 +69,4 @@ title: YouTube Auto Liker Support
   </div>
 </section>
 
-<p class="notice">Please do not include personal information, private YouTube account details, or sensitive browser data in support requests.</p>
+<p class="notice">Please do not include personal information, private account details, email addresses, or sensitive browser data in support requests. Redact Gmail Opener debug logs before sharing them.</p>
